@@ -1,5 +1,5 @@
-run: 2026-12-19 19:52 UTC
-fetch_meta: 3794 registros | 108 campanhas | gasto R$ 783865.76
+run: 2026-12-19 23:09 UTC
+fetch_meta: 3794 registros | 108 campanhas | gasto R$ 785615.67
 chaves de uma venda: ['created_at', 'currency', 'customer', 'id', 'net_amount', 'payment_method', 'product', 'reference', 'shipping', 'status', 'type', 'updated_at']
 janela 2026-01-01 -> 2026-01-11: 2 páginas, acumulado 170 vendas
 janela 2026-01-11 -> 2026-01-21: 3 páginas, acumulado 404 vendas
