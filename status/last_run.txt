@@ -1,4 +1,4 @@
-run: 2026-12-19 23:09 UTC
+run: 2026-12-20 01:58 UTC
 fetch_meta: 3794 registros | 108 campanhas | gasto R$ 785615.67
 chaves de uma venda: ['created_at', 'currency', 'customer', 'id', 'net_amount', 'payment_method', 'product', 'reference', 'shipping', 'status', 'type', 'updated_at']
 janela 2026-01-01 -> 2026-01-11: 2 páginas, acumulado 170 vendas
@@ -36,7 +36,7 @@ janela 2026-11-07 -> 2026-11-17: 2 páginas, acumulado 32213 vendas
 janela 2026-11-17 -> 2026-11-27: 4 páginas, acumulado 32550 vendas
 janela 2026-11-27 -> 2026-12-07: 3 páginas, acumulado 32835 vendas
 janela 2026-12-07 -> 2026-12-17: 1 páginas, acumulado 32919 vendas
-janela 2026-12-17 -> 2026-12-19: 1 páginas, acumulado 32942 vendas
+janela 2026-12-17 -> 2026-12-20: 1 páginas, acumulado 32942 vendas
 fetch_kiwify: 32942 vendas | páginas: 347 | status: {'paid': 24244, 'refunded': 762, 'refused': 5652, 'waiting_payment': 2259, 'chargedback': 24, 'created': 1}
 ERRO fetch_kiwify: receita fora da faixa plausível (centavos: 4119963.47 / reais: 411996347.00)
 RESULTADO: FALHA
