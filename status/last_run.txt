@@ -1,4 +1,4 @@
-run: 2026-12-31 18:52 UTC
+run: 2027-01-01 00:47 UTC
 fetch_meta: 0 registros | 0 campanhas | gasto R$ 0.00
 ERRO fetch_meta: gasto implausivelmente baixo, abortando
 RESULTADO: FALHA
